@@ -37,3 +37,5 @@ Is the size of the palette.
 0100h 4 palettes of 32 Colors palettes for EOB2 AMIGA (Muli window screens CPS as ' SCOUx.CPS')  
 
 PC: Once decompressed, the image is in standard VGA format 320x200 pixel, where 1 byte is 1 pixel.
+
+http://eob.wikispaces.com/eob.cps
